@@ -112,6 +112,7 @@ public class Polynomial {
 	 * @post: this polynomial is not changed
 	 */
 	public Polynomial getFirstDerivation() {
+		if (this.getDegree()==0 || this.getDegree()==1){return new Polynomial();}
 		double[] res = new double[this.getDegree()];
 		Polynomial pres = new Polynomial(res);
 		for (int i=0; i<this.getDegree(); i++){
