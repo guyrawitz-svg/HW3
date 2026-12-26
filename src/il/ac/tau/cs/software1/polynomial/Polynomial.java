@@ -57,7 +57,13 @@ public class Polynomial {
 	 * @pre: n >= 0
 	 */
 	public void setCoefficient(int n, double c) {
-		// TODO (Question 2): implement
+		if (this.getDegree()<n){
+			double[] newcoeff= new double[n+1];
+			for (int i = 0; i<=this.getDegree();i++){newcoeff[i]=this.coef[i];}
+			newcoeff[n]=c;
+			this.coef=newcoeff;
+		}
+		else {this.coef[n]=c;}
 	}
 
 	/*
