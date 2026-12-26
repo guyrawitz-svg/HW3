@@ -86,8 +86,11 @@ public class Polynomial {
 	 * @post: this polynomial is not changed
 	 */
 	public Polynomial multiply(double a) {
-		// TODO (Question 3): implement
-		return null;
+		double[] tcoef = this.coef.clone();
+		for (int i=0; i<=this.getDegree(); i++){
+			tcoef[i] = tcoef[i] * a;
+		}
+		return new Polynomial(tcoef);
 	}
 
 	/*
