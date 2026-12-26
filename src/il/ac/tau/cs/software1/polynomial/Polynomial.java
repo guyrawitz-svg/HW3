@@ -114,7 +114,7 @@ public class Polynomial {
 	public Polynomial getFirstDerivation() {
 		double[] res = new double[this.getDegree()];
 		for (int i=0; i<this.getDegree(); i++){
-			res[i] = (i+1)*this.coef.clone()[i];
+			res[i] = (i+1)*this.getCoefficient(i+1);
 		}
 		return new Polynomial(res);
 	}
