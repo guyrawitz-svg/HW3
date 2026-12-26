@@ -72,8 +72,12 @@ public class Polynomial {
 	 * @post: this polynomial and the given polynomial are not changed
 	 */
 	public Polynomial adds(Polynomial polynomial) {
-		// TODO (Question 3): implement
-		return null;
+		int m = Math.max(this.getDegree(),polynomial.getDegree());
+		double[] tcoef = new double[m];
+		for (int i=0; i<=m; i++){
+			tcoef[i] = this.coef[i] + polynomial.coef[i]
+		}
+		return new Polynomial(tcoef);
 	}
 
 	/*
