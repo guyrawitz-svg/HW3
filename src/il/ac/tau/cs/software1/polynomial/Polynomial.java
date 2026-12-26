@@ -23,7 +23,7 @@ public class Polynomial {
 	 * @post: later changes to the given array do not change this polynomial
 	 */
 	public Polynomial(double[] coefficients) {
-		this.coef = coefficients;
+		this.coef = coefficients.clone();
 	}
 
 	/*
