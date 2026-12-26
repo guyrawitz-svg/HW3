@@ -128,7 +128,7 @@ public class Polynomial {
 	 */
 	public boolean isExtrema(double x) {
 		if (this.getFirstDerivation().computePolynomial(x)==0.0){
-			if (this.getFirstDerivation().getFirstDerivation().computePolynomial(x)!=0){
+			if (this.getFirstDerivation().getFirstDerivation().computePolynomial(x)!=0.0){
 				return true;
 			}
 		}
