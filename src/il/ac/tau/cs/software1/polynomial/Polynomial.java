@@ -113,10 +113,11 @@ public class Polynomial {
 	 */
 	public Polynomial getFirstDerivation() {
 		double[] res = new double[this.getDegree()];
+		Polynomial pres = new Polynomial(res);
 		for (int i=0; i<this.getDegree(); i++){
-			res[i] = (i+1)*this.getCoefficient(i+1);
+			pres.setCoefficient(i,(i+1)*this.getCoefficient(i+1));
 		}
-		return new Polynomial(res);
+		return pres;
 	}
 
 	/*
