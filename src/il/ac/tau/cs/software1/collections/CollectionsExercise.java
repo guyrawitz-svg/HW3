@@ -32,13 +32,13 @@ public class CollectionsExercise {
                 }
 			}
 		}
+		}
 
 
 
 
 
-
-		return null;
+		return result;
 	}
 
 	/*
