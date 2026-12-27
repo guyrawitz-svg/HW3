@@ -13,7 +13,7 @@ public class A {
 	}
 
 	public static void printA(B b) {
-		/* complete */
+		B(b, "");
 	}
 
 	public void printA2() {
