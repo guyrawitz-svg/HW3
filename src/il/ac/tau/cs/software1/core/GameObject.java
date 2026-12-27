@@ -41,7 +41,7 @@ public abstract class GameObject {
 	public <T extends IComponent> T getComponent(Class<T> type) {
 
 		for (Object element:this.components){
-			if (element.getClass()==type && element!=null){ return type.cast(element);}
+			if (type.isInstance(element) && element!=null){ return type.cast(element);}
 		}
 		return null;
 	}
