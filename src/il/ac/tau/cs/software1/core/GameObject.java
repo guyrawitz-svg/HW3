@@ -33,6 +33,7 @@ public abstract class GameObject {
 
 	// Adds the given component to this object
 	public void addComponent(IComponent component) {
+		if (this.components==null){this.components=new ArrayList<>();}
 		this.components.add(component);
 	}
 
