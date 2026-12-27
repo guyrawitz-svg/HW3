@@ -28,7 +28,7 @@ public class A {
 			}
 		}
 		A a = new A();
-		b3.setI(l); // replace
+		b3.setI(k); // replace
 		a.instanceSetTheBs(b1, b3, b4, k);
 	}
 
